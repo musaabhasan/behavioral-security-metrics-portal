@@ -1,0 +1,86 @@
+{
+  "slug": "behavioral-security-metrics-portal",
+  "title": "Behavioral Security Metrics Portal",
+  "short_name": "BSMP",
+  "tagline": "A measurement portal that moves awareness reporting from completion rates to observable security behavior.",
+  "book": {
+    "title": "Artificial Intelligence for Security Culture Transformation",
+    "author": "Musaab Hasan",
+    "url": "https://www.amazon.com/Artificial-Intelligence-Security-Culture-Transformation/dp/3639876954",
+    "alignment": "Chapter 11: Measuring Awareness Program Effectiveness",
+    "theme": "Behavior-based measurement, risk exposure metrics, attribution, and outcome-oriented awareness analytics."
+  },
+  "dimensions": [
+    {
+      "key": "reporting_quality",
+      "label": "Reporting Quality",
+      "description": "Measures quality, speed, and usefulness of security issue reports.",
+      "weight": 1.2
+    },
+    {
+      "key": "phishing_resilience",
+      "label": "Phishing Resilience",
+      "description": "Tracks susceptibility, reporting, and repeat-risk behavior.",
+      "weight": 1.1
+    },
+    {
+      "key": "secure_workflow_adoption",
+      "label": "Secure Workflow Adoption",
+      "description": "Measures use of secure processes in daily work.",
+      "weight": 1.15
+    },
+    {
+      "key": "manager_reinforcement",
+      "label": "Manager Reinforcement",
+      "description": "Connects manager actions to team behavior outcomes.",
+      "weight": 0.95
+    },
+    {
+      "key": "risk_exposure_reduction",
+      "label": "Risk Exposure Reduction",
+      "description": "Measures movement in risky behaviors and control bypasses.",
+      "weight": 1.25
+    },
+    {
+      "key": "learning_transfer",
+      "label": "Learning Transfer",
+      "description": "Tracks whether learning changes decisions in real contexts.",
+      "weight": 1.05
+    }
+  ],
+  "workflows": [
+    "Define observable behaviors for each awareness objective.",
+    "Collect evidence from reports, simulations, assessments, and workflows.",
+    "Calculate behavior movement by team and risk theme.",
+    "Prioritize interventions where exposure remains high."
+  ],
+  "initiatives": [
+    {
+      "title": "Behavior evidence catalogue",
+      "owner": "Security Awareness",
+      "status": "active",
+      "priority": "high",
+      "impact_area": "learning_transfer"
+    },
+    {
+      "title": "Phishing resilience scorecard",
+      "owner": "Security Operations",
+      "status": "active",
+      "priority": "high",
+      "impact_area": "phishing_resilience"
+    },
+    {
+      "title": "Manager reinforcement nudges",
+      "owner": "HR",
+      "status": "planned",
+      "priority": "medium",
+      "impact_area": "manager_reinforcement"
+    }
+  ],
+  "evidence_examples": [
+    "Assessment score movement with dated evidence.",
+    "Documented behavior observations from simulations or operational workflows.",
+    "Leadership review notes, action owners, and completed improvement tasks."
+  ],
+  "accent": "#7c3aed"
+}
