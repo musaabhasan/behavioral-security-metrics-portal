@@ -1,4 +1,4 @@
-﻿# Behavioral Security Metrics Portal
+# Behavioral Security Metrics Portal
 
 A measurement portal that moves awareness reporting from completion rates to observable security behavior.
 
